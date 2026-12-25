@@ -1,0 +1,178 @@
+[
+  [
+    "gul-dhep",
+    "Gul Dhep",
+    "गूळ ढेप",
+    "गुड़ ढेप",
+    "1 KG",
+    "food",
+    "पारंपरिक गूळ ढेप. चहा, स्वयंपाक आणि रोजच्या वापरासाठी.",
+    "पारंपरिक गुड़ ढेप। चाय, खाना बनाने और रोज़मर्रा के उपयोग के लिए।",
+    "Traditional jaggery block for tea, cooking and everyday use."
+  ],
+  [
+    "gul-cube",
+    "Gul Cube (W/O Flavour)",
+    "गूळ क्यूब (विनाफ्लेव्हर)",
+    "गुड़ क्यूब (बिना फ्लेवर)",
+    "1 KG",
+    "food",
+    "विनाफ्लेव्हर गूळ क्यूब. सहज वापरता येणारा गुळाचा प्रकार.",
+    "बिना फ्लेवर के गुड़ क्यूब। आसानी से उपयोग किया जा सकने वाला गुड़।",
+    "Unflavoured jaggery cubes, convenient to use."
+  ],
+  [
+    "shatdhaut-ghrut",
+    "Shatdhaut Ghrut",
+    "शतधौत घृत",
+    "शतधौत घृत",
+    "30 GM",
+    "care",
+    "शतधौत घृत. त्वचा निगेसाठी वापरले जाणारे पारंपरिक उत्पादन.",
+    "शतधौत घृत। त्वचा की देखभाल के लिए पारंपरिक उत्पाद।",
+    "A traditional product used in skincare routines."
+  ],
+  [
+    "dantmanjan",
+    "Dantmanjan",
+    "दंतमंजन",
+    "दंतमंजन",
+    "50 GM",
+    "care",
+    "दैनंदिन दात स्वच्छतेसाठी दंतमंजन.",
+    "दैनिक दाँतों की सफाई के लिए दंतमंजन।",
+    "Traditional tooth-cleaning powder for daily oral care."
+  ],
+  [
+    "cow-ghee",
+    "Cow Ghee",
+    "गायीचे तूप",
+    "गाय का घी",
+    "1000 GM",
+    "food",
+    "गायीच्या दुधापासून तयार केलेले तूप.",
+    "गाय के दूध से तैयार किया गया घी।",
+    "Ghee prepared from cow's milk."
+  ],
+  [
+    "panchgavya-soap",
+    "Panchgavya Soap",
+    "पंचगव्य साबण",
+    "पंचगव्य साबुन",
+    "100 GM",
+    "care",
+    "पंचगव्य संकल्पनेवर आधारित स्नानासाठी साबण.",
+    "पंचगव्य परंपरा से प्रेरित स्नान साबुन।",
+    "Bathing soap inspired by the Panchgavya tradition."
+  ],
+  [
+    "glycerine-soap",
+    "Glycerine Soap",
+    "ग्लिसरीन साबण",
+    "ग्लिसरीन साबुन",
+    "80 GM",
+    "care",
+    "दैनंदिन स्नानासाठी ग्लिसरीन साबण.",
+    "रोज़ाना स्नान के लिए ग्लिसरीन साबुन।",
+    "Glycerine soap for everyday bathing."
+  ],
+  [
+    "amrutdhara",
+    "Amrutdhara",
+    "अमृतधारा",
+    "अमृतधारा",
+    "8 ML",
+    "care",
+    "लहान आकारातील अमृतधारा. वापरण्यापूर्वी पॅकवरील सूचना वाचा.",
+    "छोटे पैक में अमृतधारा। उपयोग से पहले पैक पर दिए निर्देश पढ़ें।",
+    "Amrutdhara in a compact pack. Read the package directions before use."
+  ],
+  [
+    "utane",
+    "Utane",
+    "उटणे",
+    "उबटन",
+    "50 GM",
+    "care",
+    "पारंपरिक स्नान व त्वचा निगेसाठी उटणे.",
+    "पारंपरिक स्नान और त्वचा की देखभाल के लिए उबटन।",
+    "Traditional bathing and skincare ubtan."
+  ],
+  [
+    "abhyang-oil",
+    "Abhyang Oil",
+    "अभ्यंग तेल",
+    "अभ्यंग तेल",
+    "50 ML",
+    "care",
+    "पारंपरिक अभ्यंगासाठी वापरले जाणारे तेल.",
+    "पारंपरिक अभ्यंग के लिए उपयोग किया जाने वाला तेल।",
+    "Oil for a traditional Abhyanga massage routine."
+  ],
+  [
+    "hair-oil",
+    "Hair Oil",
+    "केशतेल",
+    "केश तेल",
+    "100 ML",
+    "care",
+    "केसांच्या निगेसाठी केशतेल.",
+    "बालों की देखभाल के लिए केश तेल।",
+    "Hair oil for everyday hair care."
+  ],
+  [
+    "kakavi",
+    "Kakavi",
+    "काकवी",
+    "काकवी",
+    "1 Liter",
+    "food",
+    "उसाच्या रसापासून तयार होणारी पारंपरिक काकवी.",
+    "गन्ने के रस से तैयार पारंपरिक काकवी।",
+    "Traditional cane syrup prepared from sugarcane juice."
+  ],
+  [
+    "dhoop-stick",
+    "Dhoop Stick",
+    "धूप स्टिक",
+    "धूप स्टिक",
+    "50 GM",
+    "home",
+    "पूजा व घरातील सुगंधासाठी धूप स्टिक.",
+    "पूजा और घर में सुगंध के लिए धूप स्टिक।",
+    "Dhoop sticks for prayer rituals and home fragrance."
+  ],
+  [
+    "vedanashamak-oil",
+    "Vedanashamak Oil",
+    "वेदनाशामक तेल",
+    "वेदनाशामक तेल",
+    "100 ML",
+    "care",
+    "बाह्य वापरासाठी तेल. पॅकवरील वापराच्या सूचना पाळा.",
+    "बाहरी उपयोग के लिए तेल। पैक पर दिए गए उपयोग निर्देशों का पालन करें।",
+    "Oil for external use. Follow the directions on the product label."
+  ],
+  [
+    "halad-powder",
+    "Halad Powder",
+    "हळद पावडर",
+    "हल्दी पाउडर",
+    "250 GM",
+    "food",
+    "स्वयंपाकासाठी हळद पावडर.",
+    "खाना बनाने के लिए हल्दी पाउडर।",
+    "Turmeric powder for cooking."
+  ],
+  [
+    "gul-powder",
+    "Gul Powder",
+    "गूळ पावडर",
+    "गुड़ पाउडर",
+    "1 KG",
+    "food",
+    "गुळाचा पावडर प्रकार. स्वयंपाक व पेयांसाठी वापरता येतो.",
+    "गुड़ का पाउडर रूप। खाना और पेय बनाने में उपयोगी।",
+    "Powdered jaggery for cooking and beverages."
+  ]
+]

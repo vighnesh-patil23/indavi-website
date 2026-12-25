@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HINDAVI NATURAL CARE | Natural & Traditional Products</title>
+<meta name="description" content="Hindavi Natural Product — traditional and natural products, thoughtfully presented.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar" data-i18n="topline">परंपरेचा वारसा • नैसर्गिक उत्पादनांची खासियत</div>
+<header class="header">
+<a class="brand" href="#home"><span class="seal">H</span><span><b>HINDAVI</b><small>NATURAL CARE</small></span></a>
+<nav id="nav"><a href="#home" data-i18n="home">मुख्यपृष्ठ</a><a href="#products" data-i18n="shop">उत्पादने</a><a href="#about" data-i18n="about">आमच्याबद्दल</a><a href="#contact" data-i18n="contact">संपर्क</a></nav>
+<div class="head-actions"><select id="language" aria-label="Select language"><option value="mr">मराठी</option><option value="hi">हिंदी</option><option value="en">English</option></select><button class="cart-top" id="openCart">🛍 <span data-i18n="cart">Cart</span> <i id="cartCount">0</i></button><button class="hamb" id="hamb">☰</button></div>
+</header>
+<main>
+<section class="hero" id="home"><img src="assets/hero-brand.webp" alt="हिंदवी उत्पादनांचा पारंपरिक संग्रह"><div class="hero-overlay"></div><div class="hero-text"><span class="kicker" data-i18n="kicker">परंपरा • शुद्धता • विश्वास</span><h1 data-i18n="heroTitle">निसर्गाशी नातं,<br><em>परंपरेची साथ</em></h1><p data-i18n="heroDesc">आपल्या परंपरेतून प्रेरित खास उत्पादने — प्रत्येक घरासाठी प्रेमाने तयार केलेली.</p><a class="gold-btn" href="#products" data-i18n="explore">उत्पादने पाहा&nbsp; →</a></div><span class="hero-caption">HINDAVI • ROOTED IN TRADITION</span></section>
+<section class="promises"><div>✧ <b data-i18n="promise1">परंपरेतून प्रेरित</b><small data-i18n="promise1s">आपल्या संस्कृतीची जपणूक</small></div><div>❋ <b data-i18n="promise2">निवडक उत्पादने</b><small data-i18n="promise2s">काळजीपूर्वक सादरीकरण</small></div><div>♡ <b data-i18n="promise3">प्रेमाने तयार</b><small data-i18n="promise3s">प्रत्येक ग्राहकासाठी</small></div></section>
+<section class="products section" id="products"><div class="section-title"><span class="kicker" data-i18n="collection">आमचा संग्रह</span><h2 data-i18n="ourProducts">आमची उत्पादने</h2><p data-i18n="choose">तुमच्या आवडीची उत्पादने निवडा आणि अधिक माहिती पाहा.</p></div>
+<div class="filters"><button class="filter active" data-filter="all" data-i18n="all">सर्व</button><button class="filter" data-filter="food" data-i18n="food">खाद्य उत्पादने</button><button class="filter" data-filter="care" data-i18n="care">त्वचा व शरीर निगा</button><button class="filter" data-filter="home" data-i18n="homeCat">घर व परंपरा</button></div>
+<div class="grid" id="productGrid"></div></section>
+<section class="about" id="about"><img src="assets/hero-brand.webp" alt="हिंदवी उत्पादनांचा संग्रह"><div><span class="kicker" data-i18n="ourStory">आमची ओळख</span><h2 data-i18n="aboutTitle">परंपरेचा वारसा,<br><em>आजच्या काळासाठी</em></h2><p data-i18n="aboutDesc">हिंदवी गव्य उत्पादनांमध्ये पारंपरिक विचार आणि उत्पादनांची काळजीपूर्वक निवड यांना महत्त्व दिले जाते. आपल्या परंपरेशी जोडलेली उत्पादने तुमच्यापर्यंत पोहोचवणे हा आमचा प्रयत्न आहे.</p></div></section>
+<section class="contact" id="contact"><span class="kicker" data-i18n="contactUs">आम्ही मदतीसाठी आहोत</span><h2 data-i18n="contactTitle">उत्पादनांविषयी अधिक माहिती हवी आहे?</h2><p data-i18n="contactDesc">ऑर्डर चौकशीसाठी WhatsApp वर संपर्क करा.</p><button class="gold-btn" id="contactWA" data-i18n="whatsappContact">WhatsApp वर संपर्क करा →</button></section>
+</main>
+<footer><b>HINDAVI NATURAL CARE</b><span data-i18n="copyright">© <span id="year"></span> सर्व हक्क राखीव.</span><a href="#home" data-i18n="backTop">वर जा ↑</a></footer>
+
+<div class="shade" id="shade"></div>
+<aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h3 data-i18n="yourCart">तुमची निवड</h3><button id="closeCart">×</button></div><div id="cartItems" class="cart-items"></div><p class="drawer-note" data-i18n="cartNote">उत्पादनांची चौकशी WhatsApp वर पाठवण्यासाठी खालील बटण दाबा.</p><button class="gold-btn wide" id="sendOrder" data-i18n="sendInquiry">WhatsApp वर चौकशी पाठवा</button></aside>
+<div class="viewer" id="viewer"><button class="viewer-close" id="viewerClose">×</button><button class="viewer-arrow prev" id="prevImg">‹</button><img id="viewerImage" alt=""><button class="viewer-arrow next" id="nextImg">›</button><div class="viewer-caption" id="viewerCaption"></div></div>
+<script src="script.js"></script>
+</body></html>
